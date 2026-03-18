@@ -50,6 +50,6 @@ I specialize in **custom web development** with a strong focus on **logic-driven
 
 📩 Feel free to reach out to me on:
 
-🔹 [LinkedIn](https://www.linkedin.com/in/mian-m-jahanzaib-7b8aa7357) 🔹 [Portfolio](https://mian-m-jahanzaib.github.io/) 🔹 [Email](mailto:jahanzaibm120@gmail.com)
+🔹 [LinkedIn](https://www.linkedin.com/in/mian-m-jahanzaib) 🔹 [Portfolio](https://mian-m-jahanzaib.github.io/) 🔹 [Email](mailto:jahanzaibm120@gmail.com)
 
 </div>
