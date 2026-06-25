@@ -1,55 +1,54 @@
-<div align="center">
+# Mian Muhammad Jahanzaib
+### Full-Stack Developer · Web & Desktop Applications
 
-# 👋 Greetings, I'm Mian Muhammad Jahanzaib!
+Pakistan-based developer building production-ready web and desktop software. I work across the full stack — from database architecture and backend logic to responsive, user-focused interfaces.
 
-I hope you're here for a good reason.
-
-### About Me
-
-Hello, I'm Mian Muhammad Jahanzaib, a Full-Stack Web Developer and Computer Science student from Pakistan.
-
-🌟 **20 years old** | 🎯 **Full-Stack Developer** | 💻 **C++ Enthusiast** | 🛠️ **Problem Solver**
-
-I specialize in **custom web development** with a strong focus on **logic-driven, scalable architectures**, while also exploring low-level systems and modern software engineering trends.
+Currently in my final year of BS in Computer Science at the University of Gujrat, while taking on freelance projects and building products independently.
 
 ---
 
-### 📌 Tech Skills & Expertise
+### What I Build
 
-| 🌐 Website Development | ⚙️ Backend Development | 💾 Database & Tools |
-| :--- | :--- | :--- |
-| React.js, JavaScript | Node.js, Express.js | MongoDB, MySQL |
-| HTML5, CSS3 | Core PHP | Git, GitHub, VS Code |
-
-### 🚀 Deployment & Hosting
-
-**MERN Stack:** Vercel, Render  
-**PHP & Others:** InfinityFree, 000webhost
+- **Web Applications** — custom platforms, CMS, dashboards, and content-driven sites built with React/Next.js, Node.js, or Core PHP
+- **Desktop Applications** — offline-first, cross-platform tools using Electron.js with local database architecture
 
 ---
 
-### 📊 GitHub Stats
+### Tech Stack
 
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Mian-M-Jahanzaib&show_icons=true&theme=radical)
+**Frontend**
+React.js · Next.js · TypeScript · JavaScript (ES6+) · Tailwind CSS · HTML5 · CSS3
 
----
+**Backend & Desktop**
+Node.js · Express.js · Core PHP · Electron.js
 
-### 🔥 GitHub Streak
+**Databases**
+PostgreSQL (Neon) · MySQL · SQLite · MongoDB
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Mian-M-Jahanzaib&theme=radical)
-
----
-
-### 🚀 Most Used Languages
-
-![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Mian-M-Jahanzaib&layout=compact&theme=radical)
+**ORM & Tools**
+Prisma · Git · GitHub · Vite · Vercel · Render · cPanel · REST APIs · CI/CD
 
 ---
 
-### 🌎 Let's Connect!
+### Selected Work
 
-📩 Feel free to reach out to me on:
+| Project | Type | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Building 3960 — Property Management System** | Desktop App (Client) | Electron · React · TypeScript · SQLite | [Case Study →](https://github.com/Mian-M-Jahanzaib/building-3960-case-study) |
+| **Digi Sphere** — Custom CMS & Blog Platform | Web App | Core PHP · MySQL · JavaScript | [Live →](https://digisphere.iblogger.org) |
+| **Habit Grid** — Full-Stack Habit Tracker | Web App | React · Node.js · Express · SQLite | [Repo →](https://github.com/Mian-M-Jahanzaib/habit-grid) |
+| **E-Commerce Starter** — Full-Stack Shop + Admin Panel | Personal Project (In Progress) | Next.js · Node.js · PostgreSQL · Prisma · Tailwind CSS | [Preview →](https://jahanzaib-store.vercel.app) |
 
-🔹 [LinkedIn](https://www.linkedin.com/in/mian-m-jahanzaib) 🔹 [Portfolio](https://mian-m-jahanzaib.github.io/) 🔹 [Email](mailto:jahanzaibm120@gmail.com)
+---
 
-</div>
+### Currently
+
+- 🔨 Building a full-stack e-commerce starter with Next.js, PostgreSQL, and admin panel
+- 🌍 Open to **internship opportunities** (remote or local)
+- 💼 Available for **freelance projects**
+
+---
+
+### Connect
+
+[Portfolio](https://mian-m-jahanzaib.github.io) · [LinkedIn](https://www.linkedin.com/in/mian-m-jahanzaib) · [Email](mailto:jahanzaibm120@gmail.com)
