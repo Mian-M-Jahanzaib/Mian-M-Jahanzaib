@@ -34,7 +34,7 @@ Prisma · Git · GitHub · Vite · Vercel · Render · cPanel · REST APIs · CI
 
 | Project | Type | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Building 3960 — Property Management System** | Desktop App (Client) | Electron · React · TypeScript · SQLite | [Case Study →](https://github.com/Mian-M-Jahanzaib/building-3960-case-study) |
+| **Al Aliah International — Property Management System** | Desktop App (Client) | Electron · React · TypeScript · SQLite | [Case Study →](https://github.com/Mian-M-Jahanzaib/Al-Aliah-International-Case-Study) |
 | **Digi Sphere** — Custom CMS & Blog Platform | Web App | Core PHP · MySQL · JavaScript | [Live →](https://digisphere.iblogger.org) |
 | **Habit Grid** — Full-Stack Habit Tracker | Web App | React · Node.js · Express · SQLite | [Repo →](https://github.com/Mian-M-Jahanzaib/habit-grid) |
 | **E-Commerce Starter** — Full-Stack Shop + Admin Panel | Personal Project (In Progress) | Next.js · Node.js · PostgreSQL · Prisma · Tailwind CSS | [Preview →](https://jahanzaib-store.vercel.app) |
