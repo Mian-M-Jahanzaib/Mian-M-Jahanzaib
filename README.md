@@ -44,7 +44,6 @@ Prisma · Git · GitHub · Vite · Vercel · Render · cPanel · REST APIs · CI
 ### Currently
 
 - 🔨 Building a full-stack e-commerce starter with Next.js, PostgreSQL, and admin panel
-- 🌍 Open to **internship opportunities** (remote or local)
 - 💼 Available for **freelance projects**
 
 ---
