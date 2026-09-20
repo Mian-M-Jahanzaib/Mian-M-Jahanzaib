@@ -3,7 +3,7 @@
 
 Pakistan-based developer building production-ready web and desktop software. I work across the full stack — from database architecture and backend logic to responsive, user-focused interfaces.
 
-Currently in my final year of BS in Computer Science at the University of Gujrat, while taking on freelance projects and building products independently.
+Final-year BS Computer Science student at the University of Gujrat. Over the past year I've delivered multiple web and desktop applications for real clients through Upwork and direct outreach, and I recently completed the 10PShine Internship Program at 10Pearls, where I built a full-stack app with React, Express, Node.js, and MySQL and worked with the Git workflows and code quality tooling used in professional engineering teams.
 
 ---
 
@@ -26,7 +26,14 @@ Node.js · Express.js · Core PHP · Electron.js
 PostgreSQL (Neon) · MySQL · SQLite · MongoDB
 
 **ORM & Tools**
-Prisma · Git · GitHub · Vite · Vercel · Render · cPanel · REST APIs · CI/CD
+Prisma · Git (branching, merging, rebasing) · GitHub · SonarQube · CodeRabbit · Vite · Vercel · Render · cPanel · REST APIs · CI/CD
+
+---
+
+### Experience
+
+**Full-Stack Developer Intern — 10Pearls** (10PShine Internship Program, Cohort 9)
+Built a full-stack application with React, Express, Node.js, and MySQL. Worked with team Git workflows, AI-assisted pull request reviews (CodeRabbit), code quality analysis (SonarQube), and mentor-led evaluations.
 
 ---
 
@@ -43,11 +50,11 @@ Prisma · Git · GitHub · Vite · Vercel · Render · cPanel · REST APIs · CI
 
 ### Currently
 
-- 🔨 Building a full-stack e-commerce starter with Next.js, PostgreSQL, and admin panel
-- 💼 Available for **freelance projects**
+- 🔨 Building a full-stack e-commerce starter with Next.js, PostgreSQL, and an admin panel
+- 💼 Open to **freelance projects, internships, and full-time or part-time roles**
 
 ---
 
 ### Connect
 
-[Portfolio](https://mian-m-jahanzaib.github.io) · [LinkedIn](https://www.linkedin.com/in/mian-m-jahanzaib) · [Email](mailto:jahanzaibm120@gmail.com)
+[Portfolio](https://mian-m-jahanzaib.github.io) · [LinkedIn](https://www.linkedin.com/in/mian-m-jahanzaib) · [Email](mailto:mianmjahanzaib@gmail.com)
